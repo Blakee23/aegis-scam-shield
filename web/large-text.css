@@ -1,0 +1,350 @@
+body.large-text {
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+body.large-text .workspace {
+  grid-template-columns: 1fr;
+}
+
+body.large-text .result-panel {
+  position: relative;
+  top: 0;
+}
+
+body.large-text .header-actions {
+  gap: 12px;
+}
+
+body.large-text .header-actions a,
+body.large-text .header-actions button {
+  min-height: 54px;
+  padding: 13px 16px;
+  font: 700 18px/1.3 system-ui, sans-serif;
+}
+
+body.large-text .system-state {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+body.large-text .brand small {
+  font-size: 13px;
+}
+
+body.large-text .urgent-strip strong {
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+body.large-text .urgent-strip span {
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+body.large-text .urgent-strip button {
+  min-height: 56px;
+  padding: 14px 22px;
+  font-size: 20px;
+}
+
+body.large-text .hero-copy {
+  font-size: 24px;
+  line-height: 1.6;
+}
+
+body.large-text .guardrail-flow {
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+body.large-text .field-label,
+body.large-text .metric-label,
+body.large-text .eyebrow,
+body.large-text .section-number {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: .08em;
+}
+
+body.large-text .metric-value {
+  font-size: 44px;
+}
+
+body.large-text .privacy-note {
+  max-width: 310px;
+  font-size: 16px;
+  line-height: 1.45;
+  text-align: right;
+}
+
+body.large-text .demo-card {
+  min-height: 116px;
+  padding: 18px;
+}
+
+body.large-text .demo-card span {
+  font-size: 15px;
+}
+
+body.large-text .demo-card strong {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+body.large-text label > span:first-child {
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+body.large-text input,
+body.large-text select,
+body.large-text textarea {
+  min-height: 56px;
+  padding: 15px 17px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+body.large-text textarea {
+  min-height: 190px;
+}
+
+body.large-text .impact-fieldset legend {
+  font-size: 21px;
+  line-height: 1.45;
+}
+
+body.large-text .impact-fieldset legend span {
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+body.large-text .check-row {
+  min-height: 72px;
+  padding: 17px;
+  align-items: flex-start;
+}
+
+body.large-text .check-row input {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  margin-top: 2px;
+}
+
+body.large-text .check-row strong {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+body.large-text .check-row small,
+body.large-text .form-footer p,
+body.large-text .error-message,
+body.large-text .loading-line {
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+body.large-text .primary-button {
+  min-height: 58px;
+  padding: 16px 22px;
+  font-size: 20px;
+}
+
+body.large-text .empty-state > p:last-child {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+body.large-text .risk-ring span {
+  font-size: 16px;
+}
+
+body.large-text .risk-heading p:last-child {
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+body.large-text .decision-banner {
+  padding: 20px;
+}
+
+body.large-text .decision-banner strong {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+body.large-text .decision-banner p {
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+body.large-text .result-actions button {
+  min-height: 54px;
+  padding: 12px 16px;
+  font-size: 18px;
+}
+
+body.large-text .result-actions span {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+body.large-text .result-section-heading span {
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+body.large-text .section-intro {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+body.large-text .evidence-card {
+  padding: 18px;
+}
+
+body.large-text .evidence-card strong {
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+body.large-text .evidence-card b {
+  font-size: 16px;
+}
+
+body.large-text .evidence-card q,
+body.large-text .evidence-card p,
+body.large-text .no-evidence {
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+body.large-text .safety-list {
+  gap: 16px;
+}
+
+body.large-text .safety-list li {
+  grid-template-columns: 42px 1fr;
+  gap: 14px;
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+body.large-text .safety-list li::before {
+  font-size: 16px;
+}
+
+body.large-text .trace-row strong {
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+body.large-text .trace-row p {
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+body.large-text .trace-time {
+  font-size: 15px;
+}
+
+body.large-text .review-box p,
+body.large-text .review-status {
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+body.large-text .review-box input,
+body.large-text .review-box select,
+body.large-text .review-box button {
+  min-height: 54px;
+  font-size: 18px;
+}
+
+body.large-text .principle-grid p {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+body.large-text footer span,
+body.large-text footer a {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+body.large-text dialog li {
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+body.large-text .dialog-close {
+  width: 54px;
+  height: 54px;
+  font-size: 36px;
+}
+
+body.large-text .review-page > p,
+body.large-text .review-toolbar label {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+body.large-text .review-toolbar input {
+  width: 28px;
+  height: 28px;
+}
+
+body.large-text .review-toolbar button {
+  min-height: 56px;
+  font-size: 19px;
+}
+
+body.large-text .queue-card .queue-meta {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+body.large-text .queue-card .queue-summary,
+body.large-text .queue-card > p,
+body.large-text .queue-card summary,
+body.large-text .queue-card li {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+body.large-text .queue-card form input,
+body.large-text .queue-card form select,
+body.large-text .queue-card form button {
+  min-height: 56px;
+  font-size: 19px;
+}
+
+body.large-text .queue-empty {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  body.large-text .header-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: none;
+  }
+
+  body.large-text .header-actions a,
+  body.large-text .header-actions button {
+    width: 100%;
+    text-align: center;
+  }
+
+  body.large-text .panel-heading,
+  body.large-text .panel-heading > div {
+    align-items: flex-start;
+  }
+
+  body.large-text .privacy-note {
+    text-align: left;
+  }
+}

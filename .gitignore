@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+data/*.db
+data/*.db-*
+data/eval_report.json
+.DS_Store

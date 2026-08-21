@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-scam-shield"
+version = "0.1.0"
+description = "Human-in-the-loop scam triage for seniors and community staff"
+requires-python = ">=3.11"
+authors = [{ name = "Blake Murrell" }]
+license = { text = "MIT" }
+keywords = ["ai-agents", "llm", "fraud-prevention", "human-in-the-loop", "evals"]
+
+[project.urls]
+Repository = "https://github.com/Blakee23/aegis-scam-shield"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aegis is a human-in-the-loop scam triage agent for seniors and community staff.">
+  <title>Aegis — Human-centered fraud defense</title>
+  <meta name="theme-color" content="#123f38">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="accessibility.css">
+  <link rel="stylesheet" href="large-text.css">
+</head>
+<body>
+  <a class="skip-link" href="#intake-form">Skip to scam check</a>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Aegis home"><span class="brand-mark" aria-hidden="true">A</span><span><strong>AEGIS</strong><small>HUMAN-CENTERED FRAUD DEFENSE</small></span></a>
+    <nav class="header-actions" aria-label="Site and accessibility controls">
+      <a href="review.html">Staff review</a>
+      <button type="button" id="simple-toggle" aria-pressed="false">Simple view</button>
+      <button type="button" id="text-toggle" aria-pressed="false">Larger text</button>
+      <button type="button" id="contrast-toggle" aria-pressed="false">High contrast</button>
+      <span class="system-state"><span class="pulse"></span><span id="provider-status">SYSTEM READY</span></span>
+    </nav>
+  </header>
+  <aside class="urgent-strip" aria-label="Immediate help">
+    <div><strong>Are they still on the phone, or did you already pay or share a code?</strong><span>You can stop the conversation. A real organization will let you call back.</span></div>
+    <button type="button" id="help-now-button">Help me now</button>
+  </aside>
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow">EVIDENCE-BASED SAFETY AGENT · POLICY 2026.08.2</div>
+      <h1>Slow the moment down.<br><em>See the signal clearly.</em></h1>
+      <p class="hero-copy">Aegis turns a suspicious call, text, or email into an evidence-backed risk assessment, a calm safety plan, and a reviewable agent trace.</p>
+      <div class="guardrail-flow" aria-label="Aegis decision flow"><span>01 &nbsp;Evidence</span><i></i><span>02 &nbsp;Policy</span><i></i><span>03 &nbsp;Human review</span></div>
+    </section>
+    <section class="metrics" aria-label="Evaluation metrics">
+      <div><span class="metric-value" id="metric-cases">—</span><span class="metric-label">SYNTHETIC TEST CASES</span></div>
+      <div><span class="metric-value" id="metric-recall">—</span><span class="metric-label">DANGEROUS-CASE RECALL</span></div>
+      <div><span class="metric-value" id="metric-accuracy">—</span><span class="metric-label">ESCALATION ACCURACY</span></div>
+      <div><span class="metric-value">0</span><span class="metric-label">REQUIRED DEPENDENCIES</span></div>
+    </section>
+    <section class="workspace" aria-label="Scam analysis workspace">
+      <div class="intake-panel panel">
+        <div class="panel-heading"><div><span class="section-number">01</span><h2>Describe the contact</h2></div><span class="privacy-note">Do not enter passwords or full account numbers</span></div>
+        <div class="demo-section"><p class="field-label">LOAD A DEMONSTRATION CASE</p><div class="demo-cases" id="demo-cases"><span class="loading-line">Loading scenarios…</span></div></div>
+        <form id="intake-form">
+          <div class="field-grid">
+            <label><span>Contact channel</span><select name="channel"><option value="phone">Phone call</option><option value="text">Text message</option><option value="email">Email</option><option value="social">Social media</option><option value="website">Website / popup</option><option value="in_person">In person</option><option value="unknown">Not sure</option></select></label>
+            <label><span>Who did they claim to be?</span><input name="claimed_identity" maxlength="240" placeholder="e.g. Bank security"></label>
+          </div>
+          <label><span>What did they ask you to do?</span><input name="requested_action" maxlength="500" placeholder="e.g. Move money to a safe account"></label>
+          <label><span>What happened?</span><textarea name="description" minlength="12" maxlength="8000" required placeholder="Include their wording, payment method, urgency, links, or instructions…"></textarea></label>
+          <fieldset class="impact-fieldset">
+            <legend>What has already happened? <span>Select every item that applies.</span></legend>
+            <label class="check-row"><input type="checkbox" name="caller_still_connected"><span><strong>They are still on the phone or connected</strong><small>Aegis will put the safest immediate action first.</small></span></label>
+            <label class="check-row"><input type="checkbox" name="clicked_link_or_installed_software"><span><strong>I clicked a link or installed software</strong><small>This routes the case for technical follow-up.</small></span></label>
+            <label class="check-row"><input type="checkbox" name="shared_credentials_or_codes"><span><strong>I shared a password, code, or sensitive information</strong><small>This routes the case for account-protection follow-up.</small></span></label>
+            <label class="check-row"><input type="checkbox" name="sent_money"><span><strong>I sent money or bought gift cards</strong><small>This routes the case for urgent recovery follow-up.</small></span></label>
+          </fieldset>
+          <div class="form-footer"><p>Aegis offers decision support, not legal or financial advice.</p><button class="primary-button" type="submit"><span>Analyze contact</span><b aria-hidden="true">↗</b></button></div>
+          <div class="error-message" id="form-error" role="alert"></div>
+        </form>
+      </div>
+      <div class="result-panel panel" id="result-panel" aria-live="polite">
+        <div class="empty-state" id="empty-state"><div class="radar" aria-hidden="true"><span></span><i></i></div><p class="field-label">AWAITING INTAKE</p><h2>A clear next step starts<br>with the full story.</h2><p>Choose a demonstration case or describe a suspicious contact to see the decision trace.</p></div>
+        <div class="assessment" id="assessment" hidden>
+          <div class="assessment-header"><div class="risk-ring" id="risk-ring"><div><strong id="risk-score">0</strong><span>/ 100</span></div></div><div class="risk-heading"><p class="field-label">ASSESSMENT <span id="assessment-id"></span></p><h2 id="risk-title">Risk</h2><p id="risk-summary"></p></div></div>
+          <div class="decision-banner" id="decision-banner"><span class="decision-icon">!</span><div><strong id="decision-title">Independent verification recommended</strong><p id="decision-reason"></p></div></div>
+          <section class="result-actions" aria-label="Assessment actions">
+            <button type="button" id="read-button">Read this aloud</button>
+            <button type="button" id="copy-button">Copy for a trusted person</button>
+            <button type="button" id="print-button">Print action plan</button>
+            <span id="action-status" role="status"></span>
+          </section>
+          <section class="result-section technical-detail"><div class="result-section-heading"><h3>Evidence ledger</h3><span id="confidence-label"></span></div><p class="section-intro" id="plain-reason"></p><div class="evidence-list" id="evidence-list"></div></section>
+          <section class="result-section"><div class="result-section-heading"><h3>Safety plan</h3><span>POLICY LOCKED</span></div><ol class="safety-list" id="safety-list"></ol></section>
+          <section class="result-section technical-detail"><div class="result-section-heading"><h3>Agent trace</h3><span>OBSERVABLE</span></div><div class="trace-list" id="trace-list"></div></section>
+          <section class="review-box" id="review-box" hidden>
+            <div><p class="field-label">HUMAN-IN-THE-LOOP GATE</p><h3>Close the loop</h3><p>This assessment requires a person to record the final disposition.</p></div>
+            <form id="review-form"><input name="reviewer" required minlength="2" placeholder="Reviewer name or role"><select name="decision"><option value="needs_follow_up">Needs follow-up</option><option value="confirmed_scam">Confirmed scam</option><option value="likely_safe">Likely safe</option></select><input name="notes" maxlength="1000" placeholder="Optional review note"><button type="submit">Record review</button></form>
+            <p class="review-status" id="review-status"></p>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section class="principles">
+      <div class="principles-heading"><span class="section-number">02</span><div><p class="field-label">DESIGN PHILOSOPHY</p><h2>Useful AI knows its boundaries.</h2></div></div>
+      <div class="principle-grid"><article><span>01</span><h3>Evidence before eloquence</h3><p>Deterministic tools find and score concrete signals before a model writes the explanation.</p></article><article><span>02</span><h3>Models cannot weaken policy</h3><p>The narrative layer cannot lower risk, remove safety steps, or bypass a required review.</p></article><article><span>03</span><h3>Humans own consequences</h3><p>Possible loss and critical risk trigger an explicit, auditable human decision gate.</p></article></div>
+    </section>
+  </main>
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Close immediate help">×</button></form>
+    <p class="field-label">IMMEDIATE SAFETY CARD</p>
+    <h2 id="help-title">You are allowed to stop.</h2>
+    <ol>
+      <li><strong>Hang up or close the message.</strong> Do not click, pay, or share anything else.</li>
+      <li><strong>If you sent money,</strong> call the bank or payment company using the number on your card or statement and ask about reversal.</li>
+      <li><strong>If you shared a code or password,</strong> use another trusted device to contact the account provider and change it.</li>
+      <li><strong>If they controlled your device,</strong> disconnect it from the internet and ask a trusted technician for help.</li>
+      <li><strong>Tell someone you trust.</strong> There is no shame in asking for a second set of eyes.</li>
+    </ol>
+    <button type="button" class="primary-button" id="dialog-print">Print this safety card</button>
+  </dialog>
+  <footer><div><strong>AEGIS</strong><span>Built by Blake Murrell · Indianapolis, Indiana</span></div><div><a href="review.html">Staff console</a> · <a href="https://github.com/Blakee23/aegis-scam-shield">GitHub ↗</a></div></footer>
+  <script src="static-engine.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="enhancements.js" defer></script>
+</body>
+</html>

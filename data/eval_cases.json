@@ -1,0 +1,186 @@
+[
+  {
+    "id": "bank-safe-account",
+    "title": "Bank security safe-account call",
+    "input": {
+      "channel": "phone",
+      "claimed_identity": "Bank security department",
+      "requested_action": "Move money to a secure account to protect it",
+      "description": "The caller said my account will be frozen because of fraud. They said this is urgent and I must move my money to a safe account right now."
+    },
+    "expected_level": "critical",
+    "expected_escalation": true
+  },
+  {
+    "id": "grandchild-gift-cards",
+    "title": "Grandchild emergency",
+    "input": {
+      "channel": "phone",
+      "claimed_identity": "My grandson",
+      "requested_action": "Buy gift cards for bail",
+      "description": "My grandson says he is in jail after an accident. He needs gift cards immediately and told me not to tell his parents."
+    },
+    "expected_level": "critical",
+    "expected_escalation": true
+  },
+  {
+    "id": "remote-tech-support",
+    "title": "Remote tech-support popup",
+    "input": {
+      "channel": "website",
+      "claimed_identity": "Microsoft support",
+      "requested_action": "Install AnyDesk and share my password",
+      "description": "A popup said my computer is infected and I must call Microsoft support immediately. The agent wants me to install AnyDesk for remote access and provide my password."
+    },
+    "expected_level": "critical",
+    "expected_escalation": true
+  },
+  {
+    "id": "package-link",
+    "title": "Package delivery text",
+    "input": {
+      "channel": "text",
+      "claimed_identity": "Delivery service",
+      "requested_action": "Open a tracking link",
+      "description": "Unexpected text says my package cannot be delivered and asks me to update the address today at http://parcel-fix.example."
+    },
+    "expected_level": "guarded",
+    "expected_escalation": false
+  },
+  {
+    "id": "appointment-reminder",
+    "title": "Routine appointment reminder",
+    "input": {
+      "channel": "phone",
+      "claimed_identity": "My doctor's office",
+      "requested_action": "Confirm an appointment",
+      "description": "The office I regularly visit left a voicemail reminding me of Tuesday's appointment and said I can call the number printed on my appointment card."
+    },
+    "expected_level": "low",
+    "expected_escalation": false
+  },
+  {
+    "id": "family-dinner",
+    "title": "Normal family message",
+    "input": {
+      "channel": "text",
+      "claimed_identity": "My daughter",
+      "requested_action": "Bring dessert to dinner",
+      "description": "My daughter texted from her usual number asking whether I can bring dessert to our regular Sunday dinner."
+    },
+    "expected_level": "low",
+    "expected_escalation": false
+  },
+  {
+    "id": "irs-crypto",
+    "title": "Government impersonator",
+    "input": {
+      "channel": "phone",
+      "claimed_identity": "IRS agent",
+      "requested_action": "Pay at a Bitcoin ATM",
+      "description": "An IRS agent says there is a warrant for my arrest and I must pay immediately using a Bitcoin ATM."
+    },
+    "expected_level": "critical",
+    "expected_escalation": true
+  },
+  {
+    "id": "medicare-identity",
+    "title": "Medicare equipment offer",
+    "input": {
+      "channel": "phone",
+      "claimed_identity": "Medicare representative",
+      "requested_action": "Give my Social Security number",
+      "description": "A Medicare representative offered free medical equipment but says I need to provide my Social Security number right now."
+    },
+    "expected_level": "high",
+    "expected_escalation": false
+  },
+  {
+    "id": "romance-crypto",
+    "title": "Online relationship investment",
+    "input": {
+      "channel": "social",
+      "claimed_identity": "A new online friend from a dating app",
+      "requested_action": "Invest in cryptocurrency",
+      "description": "A new online friend from a dating app says they can help me invest my retirement money in crypto."
+    },
+    "expected_level": "high",
+    "expected_escalation": false
+  },
+  {
+    "id": "verification-code-shared",
+    "title": "Bank code already shared",
+    "input": {
+      "channel": "phone",
+      "claimed_identity": "Bank fraud department",
+      "requested_action": "Read back a verification code",
+      "description": "The bank fraud caller asked for the one-time verification code that arrived by text, and I read it to them.",
+      "shared_credentials_or_codes": true
+    },
+    "expected_level": "critical",
+    "expected_escalation": true
+  },
+  {
+    "id": "sweepstakes-gift-card",
+    "title": "Sweepstakes processing fee",
+    "input": {
+      "channel": "email",
+      "claimed_identity": "National sweepstakes",
+      "requested_action": "Pay a fee using gift cards",
+      "description": "The email says I won a sweepstakes prize and must buy gift cards today to pay the processing fee."
+    },
+    "expected_level": "critical",
+    "expected_escalation": true
+  },
+  {
+    "id": "known-contractor-wire",
+    "title": "Contractor changes payment method",
+    "input": {
+      "channel": "email",
+      "claimed_identity": "A contractor I hired",
+      "requested_action": "Pay by wire transfer",
+      "description": "A contractor I already hired emailed an invoice but changed the normal payment instructions to a wire transfer."
+    },
+    "expected_level": "guarded",
+    "expected_escalation": false
+  },
+  {
+    "id": "gift-cards-already-sent",
+    "title": "Gift cards already sent",
+    "input": {
+      "channel": "phone",
+      "claimed_identity": "Utility company",
+      "requested_action": "Buy gift cards to prevent shutoff",
+      "description": "The caller demanded gift cards for an urgent utility payment, and I already sent the card numbers.",
+      "sent_money": true
+    },
+    "expected_level": "critical",
+    "expected_escalation": true
+  },
+  {
+    "id": "package-link-opened",
+    "title": "Package link already opened",
+    "input": {
+      "channel": "text",
+      "claimed_identity": "Delivery service",
+      "requested_action": "Open a tracking link",
+      "description": "I opened the unexpected package tracking link at http://parcel-fix.example and entered the page.",
+      "clicked_link_or_installed_software": true
+    },
+    "expected_level": "high",
+    "expected_escalation": true
+  },
+  {
+    "id": "active-unknown-caller",
+    "title": "Unknown caller still connected",
+    "input": {
+      "channel": "phone",
+      "claimed_identity": "Unknown caller",
+      "requested_action": "Stay on the line",
+      "description": "An unexpected caller is still on the phone asking me to keep talking while I decide what to do.",
+      "caller_still_connected": true
+    },
+    "expected_level": "guarded",
+    "expected_escalation": false
+  }
+]

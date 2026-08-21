@@ -1,0 +1,12 @@
+{
+  "name": "Aegis Scam Shield",
+  "short_name": "Aegis",
+  "description": "A calm, human-centered scam-triage assistant with human review.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f0e8",
+  "theme_color": "#123f38",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
